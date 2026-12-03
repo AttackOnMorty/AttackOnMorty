@@ -37,10 +37,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     1 hr 44 mins          █████████████░░░░░░░░░░░░   51.74 %
-TypeScript   1 hr 2 mins           ███████▓░░░░░░░░░░░░░░░░░   30.76 %
-Other        30 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   15.08 %
-JavaScript   4 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.42 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
