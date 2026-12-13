@@ -44,9 +44,9 @@ No activity tracked
 
 #### ✍️ Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Stop Spotlight From Indexing Your AI Agents&#39; Files](https://attackonmorty.com/stop-spotlight-indexing/)
 - [How to Read Source Code](https://attackonmorty.com/how-to-read-source-code/)
 - [Long Way to Programming](https://attackonmorty.com/long-way-to-programming/)
 - [The Essence of Programming](https://attackonmorty.com/the-essence-of-programming/)
 - [How to Read Faster?](https://attackonmorty.com/how-to-read-faster/)
-- [How to Build Your Knowledge System?](https://attackonmorty.com/how-to-build-your-knowledge-system/)
 <!-- BLOG-POST-LIST:END -->
