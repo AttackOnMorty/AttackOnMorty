@@ -37,7 +37,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Other        10 hrs 28 mins        ██████████▒░░░░░░░░░░░░░░   40.79 %
+Markdown     9 hrs 44 mins         █████████▒░░░░░░░░░░░░░░░   37.93 %
+JavaScript   1 hr 15 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   04.92 %
+JSON         48 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.17 %
+Swift        47 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.11 %
 ```
 
 <!--END_SECTION:waka-->
